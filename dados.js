@@ -87,7 +87,7 @@ window.PRESENTES = [
   "nome": "Cesto de roupa cor natural",
   "link": "https://br.shp.ee/R1Xc39YH",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-R1Xc39YH.jpg",
   "temos": false
  },
  {
@@ -114,7 +114,7 @@ window.PRESENTES = [
   "nome": "Kit vassoura",
   "link": "https://br.shp.ee/cAKteMqR",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-cAKteMqR.jpg",
   "temos": false
  },
  {
@@ -141,7 +141,7 @@ window.PRESENTES = [
   "nome": "Varal de parede 4 polos/1,20m",
   "link": "https://br.shp.ee/mSRurN6P",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-mSRurN6P.jpg",
   "temos": false
  },
  {
@@ -150,7 +150,7 @@ window.PRESENTES = [
   "nome": "Varal de chão preto sem abas",
   "link": "https://br.shp.ee/X6t4aZzy",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-X6t4aZzy.jpg",
   "temos": false
  },
  {
@@ -249,7 +249,7 @@ window.PRESENTES = [
   "nome": "Manta (microfibra)",
   "link": "https://br.shp.ee/TAPTmf2m",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-TAPTmf2m.jpg",
   "temos": false
  },
  {
@@ -258,7 +258,7 @@ window.PRESENTES = [
   "nome": "Manta (microfibra)",
   "link": "https://br.shp.ee/VbAsHRf9",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-VbAsHRf9.jpg",
   "temos": false
  },
  {
@@ -267,7 +267,7 @@ window.PRESENTES = [
   "nome": "Ventilador",
   "link": "https://br.shp.ee/82grH83G",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-82grH83G.jpg",
   "temos": false
  },
  {
@@ -303,7 +303,7 @@ window.PRESENTES = [
   "nome": "Rack",
   "link": "https://br.shp.ee/Ammiq8xf",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-Ammiq8xf.jpg",
   "temos": false
  },
  {
@@ -321,7 +321,7 @@ window.PRESENTES = [
   "nome": "Espelho",
   "link": "https://br.shp.ee/xHyqpWYP",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-xHyqpWYP.jpg",
   "temos": false
  },
  {
@@ -330,7 +330,7 @@ window.PRESENTES = [
   "nome": "Prateleira",
   "link": "https://br.shp.ee/tiDnSVix",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-tiDnSVix.jpg",
   "temos": false
  },
  {
@@ -429,7 +429,7 @@ window.PRESENTES = [
   "nome": "Taça de sobremesa",
   "link": "https://br.shp.ee/zRyRKMB1",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-zRyRKMB1.jpg",
   "temos": false
  },
  {
@@ -438,7 +438,7 @@ window.PRESENTES = [
   "nome": "Taça de sobremesa",
   "link": "https://br.shp.ee/zRyRKMB1",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-zRyRKMB1.jpg",
   "temos": false
  },
  {
@@ -456,7 +456,7 @@ window.PRESENTES = [
   "nome": "Jogo de assadeiras de alumínio",
   "link": "https://br.shp.ee/nsedEKAA",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-nsedEKAA.jpg",
   "temos": false
  },
  {
@@ -492,7 +492,7 @@ window.PRESENTES = [
   "nome": "Pano de prato",
   "link": "https://br.shp.ee/BvnSUaQ6",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-BvnSUaQ6.jpg",
   "temos": false
  },
  {
@@ -519,7 +519,7 @@ window.PRESENTES = [
   "nome": "Sousplat",
   "link": "https://br.shp.ee/iUMYHHqi",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-iUMYHHqi.jpg",
   "temos": false
  },
  {
@@ -564,7 +564,7 @@ window.PRESENTES = [
   "nome": "Porta temperos",
   "link": "https://br.shp.ee/swcapfKr",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-swcapfKr.jpg",
   "temos": false
  },
  {
@@ -672,7 +672,7 @@ window.PRESENTES = [
   "nome": "Prato de bolo",
   "link": "https://br.shp.ee/d9RCcz5r",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-d9RCcz5r.jpg",
   "temos": false
  },
  {
@@ -699,7 +699,7 @@ window.PRESENTES = [
   "nome": "Cortador, espátula e colher de sorvete",
   "link": "https://br.shp.ee/ub3h16HS",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-ub3h16HS.jpg",
   "temos": false
  },
  {
@@ -708,7 +708,7 @@ window.PRESENTES = [
   "nome": "Rolo de massa médio",
   "link": "https://br.shp.ee/2VeD5VE6",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-2VeD5VE6.jpg",
   "temos": false
  },
  {
@@ -726,7 +726,7 @@ window.PRESENTES = [
   "nome": "Bandeja giratória",
   "link": "https://br.shp.ee/xAMjLFiT",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-xAMjLFiT.jpg",
   "temos": false
  },
  {
@@ -744,7 +744,7 @@ window.PRESENTES = [
   "nome": "Misturador",
   "link": "https://br.shp.ee/DLtu3npr",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-DLtu3npr.jpg",
   "temos": false
  },
  {
@@ -789,7 +789,7 @@ window.PRESENTES = [
   "nome": "Kit de tapetes de cozinha",
   "link": "https://br.shp.ee/8FaQ43Hm",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-8FaQ43Hm.jpg",
   "temos": false
  },
  {
@@ -825,7 +825,7 @@ window.PRESENTES = [
   "nome": "Liquidificador",
   "link": "https://br.shp.ee/92W2JjP3",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-92W2JjP3.jpg",
   "temos": false
  },
  {
@@ -834,7 +834,7 @@ window.PRESENTES = [
   "nome": "Cafeteira",
   "link": "https://br.shp.ee/ZkRa1oDS",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-ZkRa1oDS.jpg",
   "temos": false
  },
  {
@@ -843,7 +843,7 @@ window.PRESENTES = [
   "nome": "Processador de alimentos",
   "link": "https://br.shp.ee/Woj9aVPS",
   "loja": "Shopee",
-  "imagem": "",
+  "imagem": "fotos/sp-Woj9aVPS.jpg",
   "temos": false
  },
  {

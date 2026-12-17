@@ -139,7 +139,8 @@ main { max-width: 1080px; margin: 0 auto; padding: 22px 16px 40px; }
   background: #fff;
   border-bottom: 1px solid var(--linha);
 }
-.foto img { width: 100%; height: 100%; object-fit: contain; display: block; }
+.foto { overflow: hidden; }
+.foto img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; display: block; }
 .foto .vazio {
   position: absolute; inset: 0;
   display: grid; place-items: center; text-align: center;
