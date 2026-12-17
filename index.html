@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5EFE4">
+<title>Samuel &amp; Leilaine · Lista de presentes</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+</head>
+<body>
+<header class="topo">
+  <p class="monograma" aria-hidden="true">S <span>&amp;</span> L</p>
+  <h1>Samuel <em>&amp;</em> Leilaine</h1>
+  <p class="sub">Nosso cantinho de organização do casamento</p>
+</header>
+
+<nav class="secoes" aria-label="Seções do app">
+  <a class="ativa" href="#" aria-current="page">Presentes</a>
+  <span class="breve" title="Em breve">Convidados</span>
+  <span class="breve" title="Em breve">Artes</span>
+  <span class="breve" title="Em breve">Dress code</span>
+</nav>
+
+<main>
+  <section class="resumo" aria-live="polite">
+    <div class="barra"><div id="progresso"></div></div>
+    <p id="contagem"></p>
+  </section>
+
+  <section class="filtros">
+    <div class="chips" id="categorias" role="tablist" aria-label="Cômodos"></div>
+    <div class="linha-filtros">
+      <div class="segmento" id="situacao" role="radiogroup" aria-label="Situação">
+        <button data-v="todos" class="sel">Todos</button>
+        <button data-v="faltam">Faltam</button>
+        <button data-v="temos">Já temos</button>
+      </div>
+      <input id="busca" type="search" placeholder="Buscar presente…" aria-label="Buscar presente">
+    </div>
+  </section>
+
+  <div id="lista"></div>
+</main>
+
+<footer class="rodape">Feito com carinho para Samuel &amp; Leilaine · as marcações ficam salvas neste aparelho</footer>
+
+<script src="dados.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

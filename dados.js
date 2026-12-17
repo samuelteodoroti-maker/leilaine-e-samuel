@@ -1,0 +1,867 @@
+// Gerado por ferramentas/gerar.py — edite ferramentas/itens.tsv
+window.PRESENTES = [
+ {
+  "id": "banheiro-jogo-de-toalhas",
+  "categoria": "Banheiro",
+  "nome": "Jogo de toalhas",
+  "link": "https://meli.la/2Hsy47a",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-jogo-de-toalhas-2",
+  "categoria": "Banheiro",
+  "nome": "Jogo de toalhas",
+  "link": "https://meli.la/1aaGf7T",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-jogo-de-toalhas-3",
+  "categoria": "Banheiro",
+  "nome": "Jogo de toalhas",
+  "link": "https://meli.la/1fUo3C3",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-tapetes-de-banheiro",
+  "categoria": "Banheiro",
+  "nome": "Tapetes de banheiro",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-lixeira-preta",
+  "categoria": "Banheiro",
+  "nome": "Lixeira preta",
+  "link": "https://meli.la/2zRERuZ",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-kit-lavabo",
+  "categoria": "Banheiro",
+  "nome": "Kit lavabo",
+  "link": "https://meli.la/1bJcmjU",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-tapete-antiderrapante",
+  "categoria": "Banheiro",
+  "nome": "Tapete antiderrapante",
+  "link": "https://meli.la/1JzfmU4",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "banheiro-cesto-organizador",
+  "categoria": "Banheiro",
+  "nome": "Cesto organizador",
+  "link": "https://meli.la/1eaBrYj",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-maquina-de-lavar",
+  "categoria": "Lavanderia",
+  "nome": "Máquina de lavar",
+  "link": "https://meli.la/2cGPw33",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-cesto-de-roupa-cor-natural",
+  "categoria": "Lavanderia",
+  "nome": "Cesto de roupa cor natural",
+  "link": "https://br.shp.ee/R1Xc39YH",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-ferro",
+  "categoria": "Lavanderia",
+  "nome": "Ferro",
+  "link": "https://meli.la/26P7uf3",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-passadeira",
+  "categoria": "Lavanderia",
+  "nome": "Passadeira",
+  "link": "https://meli.la/1LdrAs9",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-kit-vassoura",
+  "categoria": "Lavanderia",
+  "nome": "Kit vassoura",
+  "link": "https://br.shp.ee/cAKteMqR",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-vassoura-de-piacava",
+  "categoria": "Lavanderia",
+  "nome": "Vassoura de piaçava",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-baldes",
+  "categoria": "Lavanderia",
+  "nome": "Baldes",
+  "link": "https://meli.la/2GQmGYc",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-varal-de-parede-4-polos-1-20m",
+  "categoria": "Lavanderia",
+  "nome": "Varal de parede 4 polos/1,20m",
+  "link": "https://br.shp.ee/mSRurN6P",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-varal-de-chao-preto-sem-abas",
+  "categoria": "Lavanderia",
+  "nome": "Varal de chão preto sem abas",
+  "link": "https://br.shp.ee/X6t4aZzy",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-pregadores",
+  "categoria": "Lavanderia",
+  "nome": "Pregadores",
+  "link": "https://meli.la/1gWMwH6",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "lavanderia-extratora-portatil-de-limpeza",
+  "categoria": "Lavanderia",
+  "nome": "Extratora portátil de limpeza",
+  "link": "https://meli.la/1TBBn3v",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-cama",
+  "categoria": "Quarto",
+  "nome": "Cama",
+  "link": "https://www.madeiramadeira.com.br/cama-casal-padrao-140-x-190-cm-cabeceira-de-palhinha-madeira-freijo-cefira-idimex-752488142.html",
+  "loja": "MadeiraMadeira",
+  "imagem": "img/cama.jpg",
+  "temos": false
+ },
+ {
+  "id": "quarto-colchao",
+  "categoria": "Quarto",
+  "nome": "Colchão",
+  "link": "https://meli.la/1uWwpGb",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-mesa-de-cabeceira",
+  "categoria": "Quarto",
+  "nome": "Mesa de cabeceira",
+  "link": "https://www.madeiramadeira.com.br/mesa-de-cabeceira-rattan-1-gaveta-1-nicho-madeira-freijo-cefira-idimex-347738658.html",
+  "loja": "MadeiraMadeira",
+  "imagem": "img/mesa-de-cabeceira.jpg",
+  "temos": false
+ },
+ {
+  "id": "quarto-mesa-de-cabeceira-2",
+  "categoria": "Quarto",
+  "nome": "Mesa de cabeceira",
+  "link": "https://www.madeiramadeira.com.br/mesa-de-cabeceira-rattan-1-gaveta-1-nicho-madeira-freijo-cefira-idimex-347738658.html",
+  "loja": "MadeiraMadeira",
+  "imagem": "img/mesa-de-cabeceira.jpg",
+  "temos": false
+ },
+ {
+  "id": "quarto-jogo-de-cama",
+  "categoria": "Quarto",
+  "nome": "Jogo de cama",
+  "link": "https://www.riachuelo.com.br/jogo-de-cama-casal-3-pecas-malha-em-algod-o-ingrid-multicor-casa-riachuelo-16544544001_sku_sku_casal_multicor",
+  "loja": "Riachuelo",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-jogo-de-cama-2",
+  "categoria": "Quarto",
+  "nome": "Jogo de cama",
+  "link": "https://www.riachuelo.com.br/jogo-de-cama-casal-4-pecas-microfibra-paisley-icaro-multicor-casa-riachuelo-16510542001_sku_sku_casal_multicor",
+  "loja": "Riachuelo",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-edredom",
+  "categoria": "Quarto",
+  "nome": "Edredom",
+  "link": "https://meli.la/13LvVgq",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-travesseiros",
+  "categoria": "Quarto",
+  "nome": "Travesseiros",
+  "link": "https://meli.la/2TdTKve",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-manta-microfibra",
+  "categoria": "Quarto",
+  "nome": "Manta (microfibra)",
+  "link": "https://br.shp.ee/TAPTmf2m",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-manta-microfibra-2",
+  "categoria": "Quarto",
+  "nome": "Manta (microfibra)",
+  "link": "https://br.shp.ee/VbAsHRf9",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "quarto-ventilador",
+  "categoria": "Quarto",
+  "nome": "Ventilador",
+  "link": "https://br.shp.ee/82grH83G",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-televisao",
+  "categoria": "Sala de estar",
+  "nome": "Televisão",
+  "link": "https://meli.la/1HLbMm1",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-sofa",
+  "categoria": "Sala de estar",
+  "nome": "Sofá",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-mesa-de-jantar",
+  "categoria": "Sala de estar",
+  "nome": "Mesa de jantar",
+  "link": "https://www.madeiramadeira.com.br/conjunto-sala-de-jantar-mesa-tampo-180cm-canto-copo-de-mdf-e-6-cadeiras-dublin-cleo-yescasa-619857394.html",
+  "loja": "MadeiraMadeira",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-rack",
+  "categoria": "Sala de estar",
+  "nome": "Rack",
+  "link": "https://br.shp.ee/Ammiq8xf",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-tapete",
+  "categoria": "Sala de estar",
+  "nome": "Tapete",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-espelho",
+  "categoria": "Sala de estar",
+  "nome": "Espelho",
+  "link": "https://br.shp.ee/xHyqpWYP",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "sala-de-estar-prateleira",
+  "categoria": "Sala de estar",
+  "nome": "Prateleira",
+  "link": "https://br.shp.ee/tiDnSVix",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-panelas",
+  "categoria": "Cozinha",
+  "nome": "Jogo de panelas",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-air-fryer",
+  "categoria": "Cozinha",
+  "nome": "Air fryer",
+  "link": "https://meli.la/2Gt8pBj",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-panela-de-pressao",
+  "categoria": "Cozinha",
+  "nome": "Panela de pressão",
+  "link": "https://meli.la/1d45vvH",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-talheres",
+  "categoria": "Cozinha",
+  "nome": "Jogo de talheres",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-jogo-de-copos",
+  "categoria": "Cozinha",
+  "nome": "Jogo de copos",
+  "link": "https://meli.la/28HSfxw",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-canecas",
+  "categoria": "Cozinha",
+  "nome": "Jogo de canecas",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-jogo-de-canecas-2",
+  "categoria": "Cozinha",
+  "nome": "Jogo de canecas",
+  "link": "https://www.oxfordporcelanas.com.br/reagente-ryo-maresia-caneca260/p",
+  "loja": "Oxford Porcelanas",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-faqueiro",
+  "categoria": "Cozinha",
+  "nome": "Faqueiro",
+  "link": "https://meli.la/1NbinSG",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-aparelho-de-jantar",
+  "categoria": "Cozinha",
+  "nome": "Aparelho de jantar",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-aparelho-de-jantar-2",
+  "categoria": "Cozinha",
+  "nome": "Aparelho de jantar",
+  "link": "https://meli.la/17Af4pP",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-taca-de-sobremesa",
+  "categoria": "Cozinha",
+  "nome": "Taça de sobremesa",
+  "link": "https://br.shp.ee/zRyRKMB1",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-taca-de-sobremesa-2",
+  "categoria": "Cozinha",
+  "nome": "Taça de sobremesa",
+  "link": "https://br.shp.ee/zRyRKMB1",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-facas-pao-carne-peixe-legumes",
+  "categoria": "Cozinha",
+  "nome": "Jogo de facas (pão, carne, peixe, legumes)",
+  "link": "https://meli.la/27RHpjS",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-assadeiras-de-aluminio",
+  "categoria": "Cozinha",
+  "nome": "Jogo de assadeiras de alumínio",
+  "link": "https://br.shp.ee/nsedEKAA",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jogo-de-assadeiras-de-vidro",
+  "categoria": "Cozinha",
+  "nome": "Jogo de assadeiras de vidro",
+  "link": "https://meli.la/1XJXgqX",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-kit-de-churrasco",
+  "categoria": "Cozinha",
+  "nome": "Kit de churrasco",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-descanso-de-panela",
+  "categoria": "Cozinha",
+  "nome": "Descanso de panela",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-pano-de-prato",
+  "categoria": "Cozinha",
+  "nome": "Pano de prato",
+  "link": "https://br.shp.ee/BvnSUaQ6",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-luva-termica",
+  "categoria": "Cozinha",
+  "nome": "Luva térmica",
+  "link": "https://meli.la/2yyPxgh",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-tabua-de-corte",
+  "categoria": "Cozinha",
+  "nome": "Tábua de corte",
+  "link": "https://meli.la/2UxH7Mm",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-sousplat",
+  "categoria": "Cozinha",
+  "nome": "Sousplat",
+  "link": "https://br.shp.ee/iUMYHHqi",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-escorredor-de-massa",
+  "categoria": "Cozinha",
+  "nome": "Escorredor de massa",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-forma-de-gelo",
+  "categoria": "Cozinha",
+  "nome": "Forma de gelo",
+  "link": "https://meli.la/2LJzRe9",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-porta-mantimentos",
+  "categoria": "Cozinha",
+  "nome": "Porta mantimentos",
+  "link": "https://meli.la/2z18hFh",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-potes-hermeticos-electrolux",
+  "categoria": "Cozinha",
+  "nome": "Potes herméticos Electrolux",
+  "link": "https://meli.la/12jeXFg",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-porta-temperos",
+  "categoria": "Cozinha",
+  "nome": "Porta temperos",
+  "link": "https://br.shp.ee/swcapfKr",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-forma-removivel",
+  "categoria": "Cozinha",
+  "nome": "Forma removível",
+  "link": "https://meli.la/1kAJgTN",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-lixeira-branca",
+  "categoria": "Cozinha",
+  "nome": "Lixeira branca",
+  "link": "https://meli.la/2kgrgN2",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-ralador",
+  "categoria": "Cozinha",
+  "nome": "Ralador",
+  "link": "https://meli.la/2xypNC9",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-ralo-de-pia",
+  "categoria": "Cozinha",
+  "nome": "Ralo de pia",
+  "link": "https://meli.la/1SogHNK",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-galheteiros",
+  "categoria": "Cozinha",
+  "nome": "Galheteiros",
+  "link": "https://meli.la/1aN4byw",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-utensilios",
+  "categoria": "Cozinha",
+  "nome": "Utensílios",
+  "link": "https://meli.la/1XYpQS3",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-amassador-e-espremedor",
+  "categoria": "Cozinha",
+  "nome": "Amassador e espremedor",
+  "link": "https://meli.la/1fgQXNT",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-copo-e-colheres-de-medida",
+  "categoria": "Cozinha",
+  "nome": "Copo e colheres de medida",
+  "link": "https://meli.la/1jbGYQG",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-peneira",
+  "categoria": "Cozinha",
+  "nome": "Peneira",
+  "link": "https://meli.la/2sKoSrT",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-pilao-para-temperos",
+  "categoria": "Cozinha",
+  "nome": "Pilão para temperos",
+  "link": "https://meli.la/1N5s1Uf",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-fuet",
+  "categoria": "Cozinha",
+  "nome": "Fuet",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-prato-de-bolo",
+  "categoria": "Cozinha",
+  "nome": "Prato de bolo",
+  "link": "https://br.shp.ee/d9RCcz5r",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-saleiro",
+  "categoria": "Cozinha",
+  "nome": "Saleiro",
+  "link": "https://meli.la/2cdUe6b",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-fruteira",
+  "categoria": "Cozinha",
+  "nome": "Fruteira",
+  "link": "https://meli.la/2x3GTqC",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-cortador-espatula-e-colher-de-sorvete",
+  "categoria": "Cozinha",
+  "nome": "Cortador, espátula e colher de sorvete",
+  "link": "https://br.shp.ee/ub3h16HS",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-rolo-de-massa-medio",
+  "categoria": "Cozinha",
+  "nome": "Rolo de massa médio",
+  "link": "https://br.shp.ee/2VeD5VE6",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-porta-papel-toalha",
+  "categoria": "Cozinha",
+  "nome": "Porta papel toalha",
+  "link": "https://meli.la/1FFZd2E",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-bandeja-giratoria",
+  "categoria": "Cozinha",
+  "nome": "Bandeja giratória",
+  "link": "https://br.shp.ee/xAMjLFiT",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-canecas",
+  "categoria": "Cozinha",
+  "nome": "Canecas",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "cozinha-misturador",
+  "categoria": "Cozinha",
+  "nome": "Misturador",
+  "link": "https://br.shp.ee/DLtu3npr",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-jarra",
+  "categoria": "Cozinha",
+  "nome": "Jarra",
+  "link": "https://meli.la/2qXaztQ",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-kit-jarra",
+  "categoria": "Cozinha",
+  "nome": "Kit jarra",
+  "link": "https://meli.la/2NXqJib",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-escorredor-de-talher",
+  "categoria": "Cozinha",
+  "nome": "Escorredor de talher",
+  "link": "https://meli.la/2BRWuAv",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-rodo-de-pia",
+  "categoria": "Cozinha",
+  "nome": "Rodo de pia",
+  "link": "https://meli.la/1cZ4zxw",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "cozinha-kit-de-tapetes-de-cozinha",
+  "categoria": "Cozinha",
+  "nome": "Kit de tapetes de cozinha",
+  "link": "https://br.shp.ee/8FaQ43Hm",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-fogao",
+  "categoria": "Eletrodomésticos",
+  "nome": "Fogão",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "eletrodomesticos-sanduicheira",
+  "categoria": "Eletrodomésticos",
+  "nome": "Sanduicheira",
+  "link": "https://meli.la/1RgGzJZ",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-filtro-de-agua",
+  "categoria": "Eletrodomésticos",
+  "nome": "Filtro de água",
+  "link": "https://meli.la/1qGu9wh",
+  "loja": "Mercado Livre",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-liquidificador",
+  "categoria": "Eletrodomésticos",
+  "nome": "Liquidificador",
+  "link": "https://br.shp.ee/92W2JjP3",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-cafeteira",
+  "categoria": "Eletrodomésticos",
+  "nome": "Cafeteira",
+  "link": "https://br.shp.ee/ZkRa1oDS",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-processador-de-alimentos",
+  "categoria": "Eletrodomésticos",
+  "nome": "Processador de alimentos",
+  "link": "https://br.shp.ee/Woj9aVPS",
+  "loja": "Shopee",
+  "imagem": "",
+  "temos": false
+ },
+ {
+  "id": "eletrodomesticos-micro-ondas",
+  "categoria": "Eletrodomésticos",
+  "nome": "Micro-ondas",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ },
+ {
+  "id": "eletrodomesticos-geladeira",
+  "categoria": "Eletrodomésticos",
+  "nome": "Geladeira",
+  "link": "",
+  "loja": "",
+  "imagem": "",
+  "temos": true
+ }
+];
