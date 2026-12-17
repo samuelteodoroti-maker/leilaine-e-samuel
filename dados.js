@@ -33,8 +33,10 @@ window.PRESENTES = [
   "nome": "Tapetes de banheiro",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": false
+  "imagem": "fotos/il-banheiro-tapetes-de-banheiro.jpg",
+  "temos": false,
+  "ilustrativa": true,
+  "busca": "https://lista.mercadolivre.com.br/tapete-banheiro"
  },
  {
   "id": "banheiro-lixeira-preta",
@@ -123,8 +125,10 @@ window.PRESENTES = [
   "nome": "Vassoura de piaçava",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": false
+  "imagem": "fotos/il-lavanderia-vassoura-de-piacava.jpg",
+  "temos": false,
+  "ilustrativa": true,
+  "busca": "https://lista.mercadolivre.com.br/vassoura-piacava"
  },
  {
   "id": "lavanderia-baldes",
@@ -285,8 +289,10 @@ window.PRESENTES = [
   "nome": "Sofá",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": false
+  "imagem": "fotos/il-sala-de-estar-sofa.jpg",
+  "temos": false,
+  "ilustrativa": true,
+  "busca": "https://lista.mercadolivre.com.br/sofa-3-lugares-linho-bege"
  },
  {
   "id": "sala-de-estar-mesa-de-jantar",
@@ -312,8 +318,10 @@ window.PRESENTES = [
   "nome": "Tapete",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": false
+  "imagem": "fotos/il-sala-de-estar-tapete.jpg",
+  "temos": false,
+  "ilustrativa": true,
+  "busca": "https://lista.mercadolivre.com.br/tapete-sala-bege-200x250"
  },
  {
   "id": "sala-de-estar-espelho",
@@ -339,8 +347,9 @@ window.PRESENTES = [
   "nome": "Jogo de panelas",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-jogo-de-panelas.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-air-fryer",
@@ -366,8 +375,9 @@ window.PRESENTES = [
   "nome": "Jogo de talheres",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-jogo-de-talheres.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-jogo-de-copos",
@@ -384,8 +394,9 @@ window.PRESENTES = [
   "nome": "Jogo de canecas",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-jogo-de-canecas.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-jogo-de-canecas-2",
@@ -411,8 +422,9 @@ window.PRESENTES = [
   "nome": "Aparelho de jantar",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-aparelho-de-jantar.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-aparelho-de-jantar-2",
@@ -474,8 +486,9 @@ window.PRESENTES = [
   "nome": "Kit de churrasco",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-kit-de-churrasco.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-descanso-de-panela",
@@ -483,8 +496,9 @@ window.PRESENTES = [
   "nome": "Descanso de panela",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-descanso-de-panela.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-pano-de-prato",
@@ -528,8 +542,9 @@ window.PRESENTES = [
   "nome": "Escorredor de massa",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-escorredor-de-massa.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-forma-de-gelo",
@@ -663,8 +678,9 @@ window.PRESENTES = [
   "nome": "Fuet",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-fuet.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-prato-de-bolo",
@@ -735,8 +751,9 @@ window.PRESENTES = [
   "nome": "Canecas",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-cozinha-canecas.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "cozinha-misturador",
@@ -798,8 +815,9 @@ window.PRESENTES = [
   "nome": "Fogão",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-eletrodomesticos-fogao.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "eletrodomesticos-sanduicheira",
@@ -852,8 +870,9 @@ window.PRESENTES = [
   "nome": "Micro-ondas",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-eletrodomesticos-micro-ondas.jpg",
+  "temos": true,
+  "ilustrativa": true
  },
  {
   "id": "eletrodomesticos-geladeira",
@@ -861,7 +880,8 @@ window.PRESENTES = [
   "nome": "Geladeira",
   "link": "",
   "loja": "",
-  "imagem": "",
-  "temos": true
+  "imagem": "fotos/il-eletrodomesticos-geladeira.jpg",
+  "temos": true,
+  "ilustrativa": true
  }
 ];

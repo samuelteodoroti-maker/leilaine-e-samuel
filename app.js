@@ -27,14 +27,17 @@
     const foto = i.imagem
       ? `<img src="${esc(i.imagem)}" alt="${esc(i.nome)}" loading="lazy">`
       : `<div class="vazio"><div>${esc(i.nome.charAt(0))}<span>${i.link ? "foto em breve" : "sem anúncio ainda"}</span></div></div>`;
-    const abre = i.link ? `href="${esc(i.link)}" target="_blank" rel="noopener"` : "";
+    const destino = i.link || i.busca || "";
+    const abre = destino ? `href="${esc(destino)}" target="_blank" rel="noopener"` : "";
+    const loja = i.loja || (t ? "Já em casa" : i.busca ? "Ainda sem anúncio escolhido" : "Ainda sem link");
+    const botao = i.link ? "Ver anúncio" : i.busca ? "Ver opções" : t ? "Já temos" : "Sem link";
     return `<article class="card${t ? " temos" : ""}">
-      <a class="foto" ${abre} ${i.link ? "" : 'tabindex="-1" aria-hidden="true"'}>${foto}${t ? '<span class="selo">Já temos</span>' : ""}</a>
+      <a class="foto" ${abre} ${destino ? "" : 'tabindex="-1" aria-hidden="true"'}>${foto}${t ? '<span class="selo">Já temos</span>' : ""}${i.ilustrativa ? '<span class="ilustra">Foto ilustrativa</span>' : ""}</a>
       <div class="corpo">
         <h3>${esc(i.nome)}</h3>
-        <span class="loja">${i.loja ? esc(i.loja) : "Ainda sem link"}</span>
+        <span class="loja">${esc(loja)}</span>
         <div class="acoes">
-          <a class="ver${i.link ? "" : " desab"}" ${abre}>${i.link ? "Ver anúncio" : "Sem link"}</a>
+          <a class="ver${destino ? "" : " desab"}" ${abre}>${botao}</a>
           <button class="marca" data-id="${esc(i.id)}" aria-pressed="${t}" title="${t ? "Desmarcar" : "Marcar como já temos"}" aria-label="${t ? "Desmarcar " : "Marcar como já temos: "}${esc(i.nome)}">${check}</button>
         </div>
       </div>
