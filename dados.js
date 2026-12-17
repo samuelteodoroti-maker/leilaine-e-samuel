@@ -6,7 +6,7 @@ window.PRESENTES = [
   "nome": "Jogo de toalhas",
   "link": "https://meli.la/2Hsy47a",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2Hsy47a.jpg",
   "temos": false
  },
  {
@@ -15,7 +15,7 @@ window.PRESENTES = [
   "nome": "Jogo de toalhas",
   "link": "https://meli.la/1aaGf7T",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1aaGf7T.jpg",
   "temos": false
  },
  {
@@ -24,7 +24,7 @@ window.PRESENTES = [
   "nome": "Jogo de toalhas",
   "link": "https://meli.la/1fUo3C3",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1fUo3C3.jpg",
   "temos": false
  },
  {
@@ -42,7 +42,7 @@ window.PRESENTES = [
   "nome": "Lixeira preta",
   "link": "https://meli.la/2zRERuZ",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2zRERuZ.jpg",
   "temos": false
  },
  {
@@ -51,7 +51,7 @@ window.PRESENTES = [
   "nome": "Kit lavabo",
   "link": "https://meli.la/1bJcmjU",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1bJcmjU.jpg",
   "temos": false
  },
  {
@@ -60,7 +60,7 @@ window.PRESENTES = [
   "nome": "Tapete antiderrapante",
   "link": "https://meli.la/1JzfmU4",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1JzfmU4.jpg",
   "temos": false
  },
  {
@@ -69,7 +69,7 @@ window.PRESENTES = [
   "nome": "Cesto organizador",
   "link": "https://meli.la/1eaBrYj",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1eaBrYj.jpg",
   "temos": false
  },
  {
@@ -78,7 +78,7 @@ window.PRESENTES = [
   "nome": "Máquina de lavar",
   "link": "https://meli.la/2cGPw33",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2cGPw33.jpg",
   "temos": false
  },
  {
@@ -96,7 +96,7 @@ window.PRESENTES = [
   "nome": "Ferro",
   "link": "https://meli.la/26P7uf3",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-26P7uf3.jpg",
   "temos": false
  },
  {
@@ -105,7 +105,7 @@ window.PRESENTES = [
   "nome": "Passadeira",
   "link": "https://meli.la/1LdrAs9",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1LdrAs9.jpg",
   "temos": false
  },
  {
@@ -132,7 +132,7 @@ window.PRESENTES = [
   "nome": "Baldes",
   "link": "https://meli.la/2GQmGYc",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2GQmGYc.jpg",
   "temos": false
  },
  {
@@ -159,7 +159,7 @@ window.PRESENTES = [
   "nome": "Pregadores",
   "link": "https://meli.la/1gWMwH6",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1gWMwH6.jpg",
   "temos": false
  },
  {
@@ -168,7 +168,7 @@ window.PRESENTES = [
   "nome": "Extratora portátil de limpeza",
   "link": "https://meli.la/1TBBn3v",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1TBBn3v.jpg",
   "temos": false
  },
  {
@@ -177,7 +177,7 @@ window.PRESENTES = [
   "nome": "Cama",
   "link": "https://www.madeiramadeira.com.br/cama-casal-padrao-140-x-190-cm-cabeceira-de-palhinha-madeira-freijo-cefira-idimex-752488142.html",
   "loja": "MadeiraMadeira",
-  "imagem": "img/cama.jpg",
+  "imagem": "fotos/cama.jpg",
   "temos": false
  },
  {
@@ -186,7 +186,7 @@ window.PRESENTES = [
   "nome": "Colchão",
   "link": "https://meli.la/1uWwpGb",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1uWwpGb.jpg",
   "temos": false
  },
  {
@@ -195,7 +195,7 @@ window.PRESENTES = [
   "nome": "Mesa de cabeceira",
   "link": "https://www.madeiramadeira.com.br/mesa-de-cabeceira-rattan-1-gaveta-1-nicho-madeira-freijo-cefira-idimex-347738658.html",
   "loja": "MadeiraMadeira",
-  "imagem": "img/mesa-de-cabeceira.jpg",
+  "imagem": "fotos/mesa-de-cabeceira.jpg",
   "temos": false
  },
  {
@@ -204,7 +204,7 @@ window.PRESENTES = [
   "nome": "Mesa de cabeceira",
   "link": "https://www.madeiramadeira.com.br/mesa-de-cabeceira-rattan-1-gaveta-1-nicho-madeira-freijo-cefira-idimex-347738658.html",
   "loja": "MadeiraMadeira",
-  "imagem": "img/mesa-de-cabeceira.jpg",
+  "imagem": "fotos/mesa-de-cabeceira.jpg",
   "temos": false
  },
  {
@@ -213,7 +213,7 @@ window.PRESENTES = [
   "nome": "Jogo de cama",
   "link": "https://www.riachuelo.com.br/jogo-de-cama-casal-3-pecas-malha-em-algod-o-ingrid-multicor-casa-riachuelo-16544544001_sku_sku_casal_multicor",
   "loja": "Riachuelo",
-  "imagem": "",
+  "imagem": "https://static.riachuelo.com.br/RCHLO/16544544001/portrait/38e9de2afc64badb73851d1970a9bd6033288978.jpg?imwidth=600",
   "temos": false
  },
  {
@@ -222,7 +222,7 @@ window.PRESENTES = [
   "nome": "Jogo de cama",
   "link": "https://www.riachuelo.com.br/jogo-de-cama-casal-4-pecas-microfibra-paisley-icaro-multicor-casa-riachuelo-16510542001_sku_sku_casal_multicor",
   "loja": "Riachuelo",
-  "imagem": "",
+  "imagem": "https://static.riachuelo.com.br/RCHLO/16510542001/portrait/c5584e63b02e16a3f28640c09049baa6270c9a11.jpg?imwidth=600",
   "temos": false
  },
  {
@@ -231,7 +231,7 @@ window.PRESENTES = [
   "nome": "Edredom",
   "link": "https://meli.la/13LvVgq",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-13LvVgq.jpg",
   "temos": false
  },
  {
@@ -240,7 +240,7 @@ window.PRESENTES = [
   "nome": "Travesseiros",
   "link": "https://meli.la/2TdTKve",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2TdTKve.jpg",
   "temos": false
  },
  {
@@ -276,7 +276,7 @@ window.PRESENTES = [
   "nome": "Televisão",
   "link": "https://meli.la/1HLbMm1",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1HLbMm1.jpg",
   "temos": false
  },
  {
@@ -294,7 +294,7 @@ window.PRESENTES = [
   "nome": "Mesa de jantar",
   "link": "https://www.madeiramadeira.com.br/conjunto-sala-de-jantar-mesa-tampo-180cm-canto-copo-de-mdf-e-6-cadeiras-dublin-cleo-yescasa-619857394.html",
   "loja": "MadeiraMadeira",
-  "imagem": "",
+  "imagem": "fotos/mesa-de-jantar.jpg",
   "temos": false
  },
  {
@@ -348,7 +348,7 @@ window.PRESENTES = [
   "nome": "Air fryer",
   "link": "https://meli.la/2Gt8pBj",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2Gt8pBj.jpg",
   "temos": false
  },
  {
@@ -357,7 +357,7 @@ window.PRESENTES = [
   "nome": "Panela de pressão",
   "link": "https://meli.la/1d45vvH",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1d45vvH.jpg",
   "temos": false
  },
  {
@@ -375,7 +375,7 @@ window.PRESENTES = [
   "nome": "Jogo de copos",
   "link": "https://meli.la/28HSfxw",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-28HSfxw.jpg",
   "temos": false
  },
  {
@@ -393,7 +393,7 @@ window.PRESENTES = [
   "nome": "Jogo de canecas",
   "link": "https://www.oxfordporcelanas.com.br/reagente-ryo-maresia-caneca260/p",
   "loja": "Oxford Porcelanas",
-  "imagem": "",
+  "imagem": "https://oxfordporcelanas.vtexassets.com/arquivos/ids/210306-600-auto/1-Cj.-C---06-Canecas-Ryo-260Ml---Mail-Order---Maresia---Rm13-9515.jpg",
   "temos": false
  },
  {
@@ -402,7 +402,7 @@ window.PRESENTES = [
   "nome": "Faqueiro",
   "link": "https://meli.la/1NbinSG",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1NbinSG.jpg",
   "temos": false
  },
  {
@@ -420,7 +420,7 @@ window.PRESENTES = [
   "nome": "Aparelho de jantar",
   "link": "https://meli.la/17Af4pP",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-17Af4pP.jpg",
   "temos": false
  },
  {
@@ -447,7 +447,7 @@ window.PRESENTES = [
   "nome": "Jogo de facas (pão, carne, peixe, legumes)",
   "link": "https://meli.la/27RHpjS",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-27RHpjS.jpg",
   "temos": false
  },
  {
@@ -465,7 +465,7 @@ window.PRESENTES = [
   "nome": "Jogo de assadeiras de vidro",
   "link": "https://meli.la/1XJXgqX",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1XJXgqX.jpg",
   "temos": false
  },
  {
@@ -501,7 +501,7 @@ window.PRESENTES = [
   "nome": "Luva térmica",
   "link": "https://meli.la/2yyPxgh",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2yyPxgh.jpg",
   "temos": false
  },
  {
@@ -510,7 +510,7 @@ window.PRESENTES = [
   "nome": "Tábua de corte",
   "link": "https://meli.la/2UxH7Mm",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2UxH7Mm.jpg",
   "temos": false
  },
  {
@@ -537,7 +537,7 @@ window.PRESENTES = [
   "nome": "Forma de gelo",
   "link": "https://meli.la/2LJzRe9",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2LJzRe9.jpg",
   "temos": false
  },
  {
@@ -546,7 +546,7 @@ window.PRESENTES = [
   "nome": "Porta mantimentos",
   "link": "https://meli.la/2z18hFh",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2z18hFh.jpg",
   "temos": false
  },
  {
@@ -555,7 +555,7 @@ window.PRESENTES = [
   "nome": "Potes herméticos Electrolux",
   "link": "https://meli.la/12jeXFg",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-12jeXFg.jpg",
   "temos": false
  },
  {
@@ -573,7 +573,7 @@ window.PRESENTES = [
   "nome": "Forma removível",
   "link": "https://meli.la/1kAJgTN",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1kAJgTN.jpg",
   "temos": false
  },
  {
@@ -582,7 +582,7 @@ window.PRESENTES = [
   "nome": "Lixeira branca",
   "link": "https://meli.la/2kgrgN2",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2kgrgN2.jpg",
   "temos": false
  },
  {
@@ -591,7 +591,7 @@ window.PRESENTES = [
   "nome": "Ralador",
   "link": "https://meli.la/2xypNC9",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2xypNC9.jpg",
   "temos": false
  },
  {
@@ -600,7 +600,7 @@ window.PRESENTES = [
   "nome": "Ralo de pia",
   "link": "https://meli.la/1SogHNK",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1SogHNK.jpg",
   "temos": false
  },
  {
@@ -609,7 +609,7 @@ window.PRESENTES = [
   "nome": "Galheteiros",
   "link": "https://meli.la/1aN4byw",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1aN4byw.jpg",
   "temos": false
  },
  {
@@ -618,7 +618,7 @@ window.PRESENTES = [
   "nome": "Utensílios",
   "link": "https://meli.la/1XYpQS3",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1XYpQS3.jpg",
   "temos": false
  },
  {
@@ -627,7 +627,7 @@ window.PRESENTES = [
   "nome": "Amassador e espremedor",
   "link": "https://meli.la/1fgQXNT",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1fgQXNT.jpg",
   "temos": false
  },
  {
@@ -636,7 +636,7 @@ window.PRESENTES = [
   "nome": "Copo e colheres de medida",
   "link": "https://meli.la/1jbGYQG",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1jbGYQG.jpg",
   "temos": false
  },
  {
@@ -645,7 +645,7 @@ window.PRESENTES = [
   "nome": "Peneira",
   "link": "https://meli.la/2sKoSrT",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2sKoSrT.jpg",
   "temos": false
  },
  {
@@ -654,7 +654,7 @@ window.PRESENTES = [
   "nome": "Pilão para temperos",
   "link": "https://meli.la/1N5s1Uf",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1N5s1Uf.jpg",
   "temos": false
  },
  {
@@ -681,7 +681,7 @@ window.PRESENTES = [
   "nome": "Saleiro",
   "link": "https://meli.la/2cdUe6b",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2cdUe6b.jpg",
   "temos": false
  },
  {
@@ -690,7 +690,7 @@ window.PRESENTES = [
   "nome": "Fruteira",
   "link": "https://meli.la/2x3GTqC",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2x3GTqC.jpg",
   "temos": false
  },
  {
@@ -717,7 +717,7 @@ window.PRESENTES = [
   "nome": "Porta papel toalha",
   "link": "https://meli.la/1FFZd2E",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1FFZd2E.jpg",
   "temos": false
  },
  {
@@ -753,7 +753,7 @@ window.PRESENTES = [
   "nome": "Jarra",
   "link": "https://meli.la/2qXaztQ",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2qXaztQ.jpg",
   "temos": false
  },
  {
@@ -762,7 +762,7 @@ window.PRESENTES = [
   "nome": "Kit jarra",
   "link": "https://meli.la/2NXqJib",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2NXqJib.jpg",
   "temos": false
  },
  {
@@ -771,7 +771,7 @@ window.PRESENTES = [
   "nome": "Escorredor de talher",
   "link": "https://meli.la/2BRWuAv",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-2BRWuAv.jpg",
   "temos": false
  },
  {
@@ -780,7 +780,7 @@ window.PRESENTES = [
   "nome": "Rodo de pia",
   "link": "https://meli.la/1cZ4zxw",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1cZ4zxw.jpg",
   "temos": false
  },
  {
@@ -807,7 +807,7 @@ window.PRESENTES = [
   "nome": "Sanduicheira",
   "link": "https://meli.la/1RgGzJZ",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1RgGzJZ.jpg",
   "temos": false
  },
  {
@@ -816,7 +816,7 @@ window.PRESENTES = [
   "nome": "Filtro de água",
   "link": "https://meli.la/1qGu9wh",
   "loja": "Mercado Livre",
-  "imagem": "",
+  "imagem": "fotos/ml-1qGu9wh.jpg",
   "temos": false
  },
  {
