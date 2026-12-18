@@ -1,4 +1,4 @@
-# Samuel & Leilaine
+# Leilaine & Samuel
 
 App do casamento. Por enquanto: lista de presentes.
 
