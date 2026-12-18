@@ -174,15 +174,6 @@ window.PRESENTES = [
   "temos": false
  },
  {
-  "id": "lavanderia-cabides",
-  "categoria": "Lavanderia",
-  "nome": "Cabides",
-  "link": "https://meli.la/1L7bvGW",
-  "loja": "Mercado Livre",
-  "imagem": "fotos/ml-1L7bvGW.jpg",
-  "temos": false
- },
- {
   "id": "quarto-cama",
   "categoria": "Quarto",
   "nome": "Cama",
@@ -279,6 +270,15 @@ window.PRESENTES = [
   "link": "https://br.shp.ee/82grH83G",
   "loja": "Shopee",
   "imagem": "fotos/sp-82grH83G.jpg",
+  "temos": false
+ },
+ {
+  "id": "quarto-cabides",
+  "categoria": "Quarto",
+  "nome": "Cabides",
+  "link": "https://meli.la/1L7bvGW",
+  "loja": "Mercado Livre",
+  "imagem": "fotos/ml-1L7bvGW.jpg",
   "temos": false
  },
  {
