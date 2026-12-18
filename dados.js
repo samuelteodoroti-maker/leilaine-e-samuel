@@ -174,6 +174,15 @@ window.PRESENTES = [
   "temos": false
  },
  {
+  "id": "lavanderia-cabides",
+  "categoria": "Lavanderia",
+  "nome": "Cabides",
+  "link": "https://meli.la/1L7bvGW",
+  "loja": "Mercado Livre",
+  "imagem": "fotos/ml-1L7bvGW.jpg",
+  "temos": false
+ },
+ {
   "id": "quarto-cama",
   "categoria": "Quarto",
   "nome": "Cama",
