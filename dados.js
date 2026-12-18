@@ -31,12 +31,10 @@ window.PRESENTES = [
   "id": "banheiro-tapetes-de-banheiro",
   "categoria": "Banheiro",
   "nome": "Tapetes de banheiro",
-  "link": "",
-  "loja": "",
-  "imagem": "fotos/il-banheiro-tapetes-de-banheiro.jpg",
-  "temos": false,
-  "ilustrativa": true,
-  "busca": "https://lista.mercadolivre.com.br/tapete-banheiro"
+  "link": "https://meli.la/1XsJqzZ",
+  "loja": "Mercado Livre",
+  "imagem": "fotos/ml-1XsJqzZ.jpg",
+  "temos": false
  },
  {
   "id": "banheiro-lixeira-preta",
