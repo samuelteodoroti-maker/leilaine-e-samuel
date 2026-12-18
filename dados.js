@@ -282,6 +282,15 @@ window.PRESENTES = [
   "temos": false
  },
  {
+  "id": "quarto-espelho",
+  "categoria": "Quarto",
+  "nome": "Espelho",
+  "link": "https://br.shp.ee/Hn3RmoGx",
+  "loja": "Shopee",
+  "imagem": "fotos/sp-Hn3RmoGx.jpg",
+  "temos": false
+ },
+ {
   "id": "sala-de-estar-televisao",
   "categoria": "Sala de estar",
   "nome": "Televisão",
